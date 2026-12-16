@@ -37,7 +37,7 @@ $warning-text: rgb(112, 90, 0);
 $brand-danger: rgb(226, 0, 13);
 $danger: $brand-danger;
 
-$link-color: $brand-primary;
+$link-color: rgb(3 97 155);
 $border-color: $erp-button-border;
 
 $state-success-text: darken($brand-success, 40%);
@@ -156,6 +156,15 @@ h6,
 .list-group .list-group-item {
   background-color: $erp-table-input !important;
 }
+
+.page-link {
+  color: $primary;
+}
+
+a:not(.text-muted) span:has(> .icon-icon_angel) {
+  color: $primary
+}
+
 //</editor-fold>
 
 //<editor-fold desc="main heading">
@@ -216,7 +225,7 @@ h1:first-child, {
 }
 
 .nav-link {
-  color: $link-color;
+  color: $brand-primary;
 }
 
 .nav-link.active {
@@ -301,6 +310,10 @@ thead {
   border-right-width: 2px !important;
   border-style: solid !important;
   border-color: $erp-table-border !important;
+}
+
+th a {
+  color: $brand-primary;
 }
 
 .shift-calendar {
